@@ -90,6 +90,9 @@ section h2 { font-family: var(--head); font-weight: 400; font-size: 17px; text-t
 .card strong { font-size: 17px; }
 .card p { margin: 0; color: var(--ink-2); text-wrap: pretty; }
 .card .label { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--amber); }
+.name-note { margin-top: 12px; border: 1.5px solid var(--rule); border-left: 4px solid var(--amber-bright); border-radius: 8px; padding: 14px 16px; background: var(--card); font-size: 15px; }
+.name-note .label { display: block; margin-bottom: 4px; font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--amber); }
+.name-note p { margin: 0; color: var(--ink-2); text-wrap: pretty; }
 .card-cta { margin-top: 12px !important; }
 
 /* The Margin: a dark panel cut from the same night sky as the hero */
