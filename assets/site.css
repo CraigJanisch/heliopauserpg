@@ -116,6 +116,7 @@ section h2 { font-family: var(--head); font-weight: 400; font-size: 17px; text-t
 .signup label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
 .signup .row { display: flex; gap: 8px; }
 .signup input[type=email] { flex: 1; min-width: 0; font: 15px var(--sans); color: var(--ink); background: var(--card); border: 1.5px solid var(--ink-2); border-radius: 6px; padding: 8px 10px; min-height: 44px; }
+.signup .privacy { margin: 10px 0 0; font-size: 13px; color: var(--ink-2); }
 .hidden { display: none; }
 @media (max-width: 520px) { .signup .row { flex-direction: column; } }
 
